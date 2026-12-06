@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.3.28)  6 DEC 2026 00:15
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.3.28)  6 DEC 2026 01:54
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -150,8 +150,7 @@ File: l3backend-xetex.def 2025-10-09 L3 backend support: XeTeX
 \g__graphics_track_int=\count293
 \g__pdfannot_backend_int=\count294
 \g__pdfannot_backend_link_int=\count295
-)
-No file Home.aux.
+) (./Home.aux)
 \openout1 = `Home.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 5.
@@ -175,38 +174,29 @@ LaTeX Font Info:    ... okay on input line 5.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 5.
 LaTeX Font Info:    ... okay on input line 5.
 Package hyperref Info: Link coloring OFF on input line 5.
+ (./Home.out) (./Home.out)
 \@outlinefile=\write3
 \openout3 = `Home.out'.
 
-
-Package hyperref Warning: Rerun to get /PageLabels entry.
-
 File: static/assets/img/photo.jpg Graphic file (type bmp)
 <static/assets/img/photo.jpg>
-[1
+ [1
 
 ] [2] (./Home.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
-
-
-Package rerunfilecheck Warning: File `Home.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `Home.out':
-(rerunfilecheck)             Before: <no file>
-(rerunfilecheck)             After:  D41D8CD98F00B204E9800998ECF8427E;0.
+Package rerunfilecheck Info: File `Home.out' has not changed.
+(rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 8197 strings out of 468168
- 125483 string characters out of 5436524
- 530519 words of memory out of 5000000
- 36876 multiletter control sequences out of 15000+600000
+ 8205 strings out of 468168
+ 125579 string characters out of 5436524
+ 533574 words of memory out of 5000000
+ 36878 multiletter control sequences out of 15000+600000
  640436 words of font info for 47 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 72i,5n,79p,867b,328s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,5n,79p,868b,398s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on Home.pdf (2 pages).

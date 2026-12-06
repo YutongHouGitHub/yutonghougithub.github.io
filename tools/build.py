@@ -1,4 +1,4 @@
-"""Build the three LaTeX documents with TeX Live, inside temporary directories."""
+"""Build the LaTeX documents with TeX Live, inside temporary directories."""
 import concurrent.futures
 import html
 import re
@@ -8,7 +8,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = {"Home": "index.html", "Education": "education.html", "Research": "research.html"}
+PAGES = { "Home": "index.html", "Education": "education.html", "Research": "research.html", "About": "about.html"}
 # Keep links from the earlier site working after the section headings were renamed.
 ANCHORS = {"professional-membership": "academic", "honors-and-awards": "awards",
            "project": "experience", "publication": "publications"}
@@ -47,8 +47,8 @@ def convert(name, template):
             intro = re.sub(r"^\s*</p>", "", intro)
             if not intro.lstrip().startswith("<p"):
                 intro = "<p>" + intro
-            body = (body[:start] + '<table class="imgtable" role="presentation"><tr><td>' + pic +
-                    '</td><td>' + intro + '</td></tr></table>' + sep + rest)
+            body = (body[:start] + '<div class="profile">' + pic +
+                    '<div>' + intro + '</div></div>' + sep + rest)
     links = []
     for label, url in PAGES.items():
         active = ' class="current" aria-current="page"' if label == name else ''
@@ -65,4 +65,4 @@ if __name__ == "__main__":
         outputs = {name: job.result() for name, job in jobs.items()}
     for name, page in outputs.items():
         (ROOT / PAGES[name]).write_text(page, encoding="utf-8")
-    print("Home, Education and Research updated.")
+    print("Updated: " + ", ".join(PAGES))

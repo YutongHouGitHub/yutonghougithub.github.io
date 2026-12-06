@@ -8,25 +8,26 @@ table#tlayout {
 }
 #layout-content { overflow-wrap: anywhere; }
 
+.profile { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: center; gap: 1em; }
 @media (max-width: 640px) {
+  .profile { display: block; }
+  .profile > img { margin-bottom: .8em; }
   #tlayout, #tlayout > tbody, #tlayout > tbody > tr,
-  #layout-menu, #layout-content, .imgtable, .imgtable tbody,
-  .imgtable tr, .imgtable td { display: block; }
+  #layout-menu, #layout-content { display: block; }
   #layout-menu { width: auto; white-space: normal; padding: .4em; }
   #layout-menu .menu-item { display: inline-block; padding: .15em; text-indent: 0; }
-  .imgtable td { padding-left: 0; }
 }
 
 #layout-content main img { height: auto; max-width: 100%; }
 
-#research dl.description {
+dl.description {
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);
   column-gap: .6em;
   align-items: baseline;
 }
-#research dl.description > dt,
-#research dl.description > dd { margin: 0; }
-#research dl.description > dt > strong { font-weight: normal; }
-#research dl.description > dt > strong::before { content: "["; }
-#research dl.description > dt > strong::after { content: "]"; }
+dl.description > dt,
+dl.description > dd { margin: 0; }
+dl.description > dt > strong { font-weight: normal; }
+dl.description > dt > strong::before { content: "["; }
+dl.description > dt > strong::after { content: "]"; }

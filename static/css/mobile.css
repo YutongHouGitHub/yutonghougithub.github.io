@@ -1,0 +1,32 @@
+table#tlayout {
+  width: 100%;
+  box-sizing: border-box;
+}
+#layout-menu { width: 1%; vertical-align: top; }
+@media (min-width: 641px) {
+  #layout-menu > nav { position: sticky; top: 1em; }
+}
+#layout-content { overflow-wrap: anywhere; }
+
+@media (max-width: 640px) {
+  #tlayout, #tlayout > tbody, #tlayout > tbody > tr,
+  #layout-menu, #layout-content, .imgtable, .imgtable tbody,
+  .imgtable tr, .imgtable td { display: block; }
+  #layout-menu { width: auto; white-space: normal; padding: .4em; }
+  #layout-menu .menu-item { display: inline-block; padding: .15em; text-indent: 0; }
+  .imgtable td { padding-left: 0; }
+}
+
+#layout-content main img { height: auto; max-width: 100%; }
+
+#research dl.description {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: .6em;
+  align-items: baseline;
+}
+#research dl.description > dt,
+#research dl.description > dd { margin: 0; }
+#research dl.description > dt > strong { font-weight: normal; }
+#research dl.description > dt > strong::before { content: "["; }
+#research dl.description > dt > strong::after { content: "]"; }

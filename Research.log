@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.3.28)  6 DEC 2026 01:23
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.3.28)  6 DEC 2026 02:46
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -243,12 +243,12 @@ Package rerunfilecheck Info: File `Research.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 8270 strings out of 468168
- 127848 string characters out of 5436524
+ 8272 strings out of 468168
+ 127867 string characters out of 5436524
  533594 words of memory out of 5000000
- 36935 multiletter control sequences out of 15000+600000
- 650696 words of font info for 50 fonts, out of 8000000 for 9000
+ 36936 multiletter control sequences out of 15000+600000
+ 653688 words of font info for 51 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 72i,5n,79p,596b,408s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,5n,79p,595b,408s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on Research.pdf (7 pages).
